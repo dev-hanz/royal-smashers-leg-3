@@ -143,34 +143,44 @@
       </div>
     </section>
 
-    <section class="section ranking event-timeline" id="schedule">
-      <div>
-        <p class="label">Game day timeline</p>
-        <h2>10 AM–4 PM</h2>
+    <section class="section event-timeline" id="schedule" aria-labelledby="timeline-title">
+      <header class="timeline-heading">
+        <h2 id="timeline-title">Game day timeline</h2>
         <p>Sunday, December 13 · Philippine time</p>
-      </div>
-      <ol class="event-order" aria-label="Event order">
-        <li><span>Announcements, team selection, and warmup</span><strong>10:00–10:30 AM</strong></li>
-        <li><span>Round-robin qualifiers · 3 courts</span><strong>10:30 AM–1:00 PM</strong></li>
-        <li><span>Break and standings confirmation</span><strong>1:00–2:00 PM</strong></li>
-        <li><span>Semifinals, battle for third, and championship · 1 court</span><strong>2:00–3:30 PM</strong></li>
-        <li><span>Awards</span><strong>3:30–4:00 PM</strong></li>
-      </ol>
-      <div class="qualifier-slots">
-        <h3>Qualifier slot starts</h3>
-        <p>Planned starts are 15 minutes apart. Matchups and courts will be assigned after teams are picked on game day.</p>
-        <ol class="slot-grid">
-          <li><span>Slot 1</span><time datetime="10:30">10:30 AM</time></li>
-          <li><span>Slot 2</span><time datetime="10:45">10:45 AM</time></li>
-          <li><span>Slot 3</span><time datetime="11:00">11:00 AM</time></li>
-          <li><span>Slot 4</span><time datetime="11:15">11:15 AM</time></li>
-          <li><span>Slot 5</span><time datetime="11:30">11:30 AM</time></li>
-          <li><span>Slot 6</span><time datetime="11:45">11:45 AM</time></li>
-          <li><span>Slot 7</span><time datetime="12:00">12:00 PM</time></li>
-          <li><span>Slot 8</span><time datetime="12:15">12:15 PM</time></li>
-          <li><span>Slot 9</span><time datetime="12:30">12:30 PM</time></li>
-          <li><span>Slot 10</span><time datetime="12:45">12:45 PM</time></li>
-        </ol>
+      </header>
+      <div class="timeline-tables">
+        <div class="timeline-card">
+          <table class="timeline-table">
+            <caption>Event schedule</caption>
+            <thead><tr><th scope="col">Time</th><th scope="col">Activity</th></tr></thead>
+            <tbody>
+              <tr><td>10:00–10:30 AM</td><th scope="row">Opening<small>Announcements, team selection, and warmup</small></th></tr>
+              <tr class="qualifier-row"><td>10:30 AM–1:00 PM</td><th scope="row">Round-robin qualifiers<small>3 courts</small></th></tr>
+              <tr><td>1:00–2:00 PM</td><th scope="row">Break<small>Standings confirmation</small></th></tr>
+              <tr><td>2:00–3:30 PM</td><th scope="row">Playoffs<small>Semifinals, battle for third, and championship · 1 court</small></th></tr>
+              <tr><td>3:30–4:00 PM</td><th scope="row">Awards</th></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="timeline-card" id="qualifier-slots">
+          <table class="timeline-table slot-table" aria-describedby="slot-note">
+            <caption>Qualifier slot starts</caption>
+            <thead><tr><th scope="col">Slot</th><th scope="col">Planned start</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Slot 1</th><td><time datetime="10:30">10:30 AM</time></td></tr>
+              <tr><th scope="row">Slot 2</th><td><time datetime="10:45">10:45 AM</time></td></tr>
+              <tr><th scope="row">Slot 3</th><td><time datetime="11:00">11:00 AM</time></td></tr>
+              <tr><th scope="row">Slot 4</th><td><time datetime="11:15">11:15 AM</time></td></tr>
+              <tr><th scope="row">Slot 5</th><td><time datetime="11:30">11:30 AM</time></td></tr>
+              <tr><th scope="row">Slot 6</th><td><time datetime="11:45">11:45 AM</time></td></tr>
+              <tr><th scope="row">Slot 7</th><td><time datetime="12:00">12:00 PM</time></td></tr>
+              <tr><th scope="row">Slot 8</th><td><time datetime="12:15">12:15 PM</time></td></tr>
+              <tr><th scope="row">Slot 9</th><td><time datetime="12:30">12:30 PM</time></td></tr>
+              <tr><th scope="row">Slot 10</th><td><time datetime="12:45">12:45 PM</time></td></tr>
+            </tbody>
+          </table>
+          <p class="slot-note" id="slot-note">Slots start 15 minutes apart. Matchups and courts will be assigned after teams are picked.</p>
+        </div>
       </div>
     </section>
 
