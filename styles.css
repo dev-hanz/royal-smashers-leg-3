@@ -21,8 +21,37 @@ a:focus-visible { outline: 2px solid #91a5b8; outline-offset: 4px; }
 .event-order li { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid #ffffff40; }
 .event-order strong { text-align: right; }
 .pending-board h3 { margin-top: 32px; }
+.group-draw { margin: 0; }
+.group-draw figcaption { font-size: 1.25rem; font-weight: 800; }
+.group-draw p { margin: 4px 0 16px; }
+.group-grid, .example-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.group-a { --group-accent: #1c5686; }
+.group-b { --group-accent: #305e57; }
+.group-grid article { background: #fff; padding: 20px; border-top: 4px solid var(--group-accent); }
+.group-grid h3 { margin-bottom: 14px; font-size: 1.4rem; }
+.group-grid ul { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.group-grid li { background: var(--group-accent); color: #fff; padding: 8px 12px; font-weight: 700; }
+.walkthrough { margin-top: 36px; }
+.walkthrough > h3 { margin-bottom: 12px; font-size: clamp(1.5rem, 4vw, 2.25rem); }
+.walkthrough > p { margin: 0 0 16px; }
+.walkthrough details { margin-top: 8px; border: 1px solid var(--line); background: #fff; }
+.walkthrough summary { padding: 16px 20px; cursor: pointer; color: #fff; background: var(--navy); font-weight: 700; }
+.walkthrough summary:focus-visible { outline: 3px solid #9fb6cc; outline-offset: -5px; }
+.walkthrough-step { padding: 20px; }
+.walkthrough-step p:first-child { margin-top: 0; }
+.walkthrough-step p:last-child { margin-bottom: 0; }
+.example-grid h4 { margin: 0 0 8px; }
+.match-list { margin: 0; display: grid; gap: 6px; }
+.match-list div, .bracket-example li { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 8px; padding: 8px 12px; background: var(--mist); }
+.match-list div { border-left: 4px solid var(--group-accent); }
+.match-list dd { margin: 0; font-weight: 800; }
+.bracket-example { list-style: none; display: grid; gap: 6px; padding: 0; margin: 0; }
+.calltime-details .map-link { margin-top: 8px; font-size: 0.875rem; }
 @media (max-width: 900px) {
   .topbar { position: static; flex-wrap: wrap; gap: 8px 16px; }
   .topbar nav { display: flex; flex-wrap: wrap; gap: 8px 16px; width: 100%; margin: 0; }
   main section[id] { scroll-margin-top: 16px; }
+}
+@media (max-width: 600px) {
+  .group-grid, .example-grid { grid-template-columns: 1fr; }
 }
