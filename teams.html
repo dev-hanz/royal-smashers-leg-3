@@ -7,6 +7,7 @@
   <meta name="description" content="The official Royal Smashers Leg 3 roster of 10 doubles teams.">
   <title>Official Teams | Royal Smashers Leg 3</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="teams.css">
 </head>
 <body>
   <header class="topbar">
@@ -19,24 +20,38 @@
     </nav>
   </header>
 
-  <main>
-    <header class="section rules-hero">
-      <p class="kicker">Royal Smashers · Leg 3</p>
-      <h1>Official teams</h1>
-      <p class="roster-summary">10 doubles teams · 20 players</p>
+  <main class="teams-page">
+    <header class="teams-hero">
+      <div class="teams-hero-inner">
+        <div class="teams-intro">
+          <p class="teams-kicker">Royal Smashers <span>Leg 3</span></p>
+          <h1>Official <span>teams</span></h1>
+          <ul class="teams-count" aria-label="Roster totals">
+            <li><strong>10</strong><span>Doubles teams</span></li>
+            <li><strong>20</strong><span>Players</span></li>
+          </ul>
+          <a class="roster-jump" href="#roster">Meet the teams <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="court-art" aria-hidden="true">
+          <div class="court-lines"><span></span></div>
+          <div class="court-net"></div>
+          <div class="court-ball"></div>
+        </div>
+      </div>
     </header>
-    <section class="section team-roster" aria-label="Official team roster">
+    <section class="team-roster" id="roster" aria-labelledby="roster-title">
+      <h2 id="roster-title">Doubles roster</h2>
       <ul class="roster-grid">
-        <li class="rule-card"><h2>Mhie&amp;Dhie</h2><ul class="roster-pair"><li>Gio Cruz</li><li>Edward Lopez</li></ul></li>
-        <li class="rule-card"><h2>Team Mjolnir</h2><ul class="roster-pair"><li>Jericho Repito</li><li>Ancel Chan</li></ul></li>
-        <li class="rule-card"><h2>Team Rocket</h2><ul class="roster-pair"><li>Jarmel Fuentes</li><li>Lee Abrenica</li></ul></li>
-        <li class="rule-card"><h2>Dinky VinKee</h2><ul class="roster-pair"><li>Vince Jherod Achumbre</li><li>Michael Bryan Transfiguracion</li></ul></li>
-        <li class="rule-card"><h2>Hit Happens</h2><ul class="roster-pair"><li>Lemuel Calisaan</li><li>Cristian Ramos</li></ul></li>
-        <li class="rule-card"><h2>JnT Express</h2><ul class="roster-pair"><li>Mary Joyce Quezada</li><li>Christian Loyola</li></ul></li>
-        <li class="rule-card"><h2>Tinakwil</h2><ul class="roster-pair"><li>Byren Laggui</li><li>Kenneth Cruz</li></ul></li>
-        <li class="rule-card"><h2>Team Emiringhuyy</h2><ul class="roster-pair"><li>Christine Joy Magat</li><li>Niño Karl Maturan</li></ul></li>
-        <li class="rule-card"><h2>McGraw</h2><ul class="roster-pair"><li>Remy Jalea</li><li>Edrian Viray</li></ul></li>
-        <li class="rule-card"><h2>HAnnezy</h2><ul class="roster-pair"><li>Anne Del Rosario</li><li>Hanz Salando</li></ul></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">MD</span><div><h3>Mhie&amp;Dhie</h3><ul class="roster-pair"><li>Gio Cruz</li><li>Edward Lopez</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">TM</span><div><h3>Team Mjolnir</h3><ul class="roster-pair"><li>Jericho Repito</li><li>Ancel Chan</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">TR</span><div><h3>Team Rocket</h3><ul class="roster-pair"><li>Jarmel Fuentes</li><li>Lee Abrenica</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">DV</span><div><h3>Dinky VinKee</h3><ul class="roster-pair"><li>Vince Jherod Achumbre</li><li>Michael Bryan Transfiguracion</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">HH</span><div><h3>Hit Happens</h3><ul class="roster-pair"><li>Lemuel Calisaan</li><li>Cristian Ramos</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">JT</span><div><h3>JnT Express</h3><ul class="roster-pair"><li>Mary Joyce Quezada</li><li>Christian Loyola</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">TW</span><div><h3>Tinakwil</h3><ul class="roster-pair"><li>Byren Laggui</li><li>Kenneth Cruz</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">TE</span><div><h3>Team Emiringhuyy</h3><ul class="roster-pair"><li>Christine Joy Magat</li><li>Niño Karl Maturan</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">MG</span><div><h3>McGraw</h3><ul class="roster-pair"><li>Remy Jalea</li><li>Edrian Viray</li></ul></div></li>
+        <li class="roster-card"><span class="team-mark" aria-hidden="true">HA</span><div><h3>HAnnezy</h3><ul class="roster-pair"><li>Anne Del Rosario</li><li>Hanz Salando</li></ul></div></li>
       </ul>
     </section>
   </main>
