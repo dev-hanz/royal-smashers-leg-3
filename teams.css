@@ -1,17 +1,12 @@
 .teams-page {
-  --court-night: #061622;
-  --court-deep: #0a2432;
-  --court-line: #8bd7cb;
-  --ball: #e8fc79;
-  --roster-paper: #eef3f1;
   font-family: Arial, sans-serif;
 }
 
 .teams-hero {
   overflow: hidden;
-  color: #f3faf6;
-  background: radial-gradient(ellipse at 80% 56%, #16414a, transparent 55%), var(--court-night);
-  border-bottom: 5px solid var(--ball);
+  color: var(--white);
+  background: radial-gradient(ellipse at 80% 56%, var(--blue), transparent 55%), var(--ink);
+  border-bottom: 5px solid var(--steel);
 }
 
 .teams-hero-inner {
@@ -36,31 +31,31 @@
   letter-spacing: .15em;
   text-transform: uppercase;
 }
-.teams-kicker span { padding: 4px 8px; color: var(--ball); border: 1px solid #e8fc7970; }
+.teams-kicker span { padding: 4px 8px; color: var(--mist); border: 1px solid var(--steel); }
 .teams-hero h1 {
   margin: 0;
   font: 900 clamp(3.4rem, 8.1vw, 8.5rem)/.84 Impact, 'Arial Narrow', Arial, sans-serif;
   letter-spacing: .015em;
 }
-.teams-hero h1 span { display: block; margin-top: .08em; color: var(--ball); }
+.teams-hero h1 span { display: block; margin-top: .08em; color: var(--steel); }
 
 .teams-count { display: flex; flex-wrap: wrap; gap: 14px 30px; margin: 26px 0; padding: 0; list-style: none; }
-.teams-count li { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; color: #c4dbdb; }
-.teams-count strong { color: #fff; font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+.teams-count li { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; color: var(--line); }
+.teams-count strong { color: var(--white); font-size: 1.45rem; font-variant-numeric: tabular-nums; }
 .roster-jump {
   display: inline-flex;
   gap: 16px;
   align-items: center;
   padding: 11px 15px;
   border: 1px solid transparent;
-  background: var(--ball);
-  color: var(--court-night);
+  background: var(--mist);
+  color: var(--ink);
   font-weight: 800;
   text-decoration: none;
   transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
 }
-.roster-jump:hover { background: transparent; color: var(--ball); border-color: var(--ball); }
-.roster-jump:focus-visible { outline-color: var(--ball); }
+.roster-jump:hover { background: transparent; color: var(--white); border-color: var(--steel); }
+.roster-jump:focus-visible { outline-color: var(--steel); }
 
 .court-art {
   position: relative;
@@ -74,23 +69,23 @@
   position: absolute;
   inset: 8% 10%;
   transform: rotate(-24deg) skewX(-10deg);
-  border: 2px solid #a5e6db;
-  background: linear-gradient(90deg, transparent 49.6%, #8bd7cbaa 49.6% 50.4%, transparent 50.4%),
-    linear-gradient(0deg, #13434f 0 26%, #9de3d7 26% 26.6%, #17645e 26.6% 73.4%, #9de3d7 73.4% 74%, #13434f 74%);
-  box-shadow: 0 0 0 10px #102b37, 0 0 0 11px #45626b, 0 35px 54px #0006;
+  border: 2px solid var(--line);
+  background: linear-gradient(90deg, transparent 49.6%, var(--steel) 49.6% 50.4%, transparent 50.4%),
+    linear-gradient(0deg, var(--navy) 0 26%, var(--line) 26% 26.6%, var(--blue) 26.6% 73.4%, var(--line) 73.4% 74%, var(--navy) 74%);
+  box-shadow: 0 0 0 10px var(--ink), 0 0 0 11px var(--steel), 0 35px 54px #0006;
 }
-.court-lines span { position: absolute; inset: 26.6% 0; background: #17645e; }
+.court-lines span { position: absolute; inset: 26.6% 0; background: var(--blue); }
 .court-net {
   position: absolute;
   top: 46%;
   left: 4%;
   right: 4%;
   height: 8%;
-  border-top: 2px solid #c7eee7;
-  background: repeating-linear-gradient(90deg, transparent 0 7px, #b1dcd655 7px 8px),
-    repeating-linear-gradient(0deg, #06202bbf 0 6px, #7abab360 6px 7px);
+  border-top: 2px solid var(--mist);
+  background: repeating-linear-gradient(90deg, transparent 0 7px, var(--steel) 7px 8px),
+    repeating-linear-gradient(0deg, var(--ink) 0 6px, var(--steel) 6px 7px);
   transform: rotate(-24deg) skewY(13deg);
-  box-shadow: 0 4px 10px #020b11a0;
+  box-shadow: 0 4px 10px #0006;
 }
 .court-ball {
   position: absolute;
@@ -99,8 +94,8 @@
   width: 26%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle at 28% 25%, #fffcb7, #e8fc79 34%, #91bb38 77%, #567927);
-  box-shadow: -12px 20px 25px #020d14a0, 0 0 30px #e8fc7930;
+  background: radial-gradient(circle at 28% 25%, var(--white), var(--mist) 34%, var(--steel) 77%, var(--blue));
+  box-shadow: -12px 20px 25px #0008;
   animation: ball-land 1000ms 130ms cubic-bezier(.16,1,.3,1) both;
 }
 .court-ball::after {
@@ -108,11 +103,11 @@
   position: absolute;
   inset: 13%;
   border-radius: 50%;
-  background: radial-gradient(circle, #294930 22%, transparent 29%) 0 0 / 21% 22%;
+  background: radial-gradient(circle, var(--navy) 22%, transparent 29%) 0 0 / 21% 22%;
   transform: rotate(-25deg);
 }
 
-.team-roster { padding: clamp(42px, 7vw, 86px) max(clamp(22px, 6vw, 96px), calc((100% - 1248px) / 2)); background: var(--roster-paper); }
+.team-roster { padding: clamp(42px, 7vw, 86px) max(clamp(22px, 6vw, 96px), calc((100% - 1248px) / 2)); background: var(--mist); }
 .team-roster h2 { margin-bottom: 23px; font-size: clamp(2rem, 5vw, 3.75rem); line-height: .98; }
 .roster-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
 .roster-card {
@@ -123,9 +118,9 @@
   gap: clamp(14px, 2.4vw, 28px);
   min-height: 145px;
   padding: clamp(15px, 2.4vw, 24px);
-  border: 1px solid #c9d9d5;
-  border-left: 4px solid var(--team-accent);
-  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--steel);
+  background: var(--white);
   transition: border-color 180ms ease, box-shadow 180ms ease, transform 220ms ease;
 }
 .roster-card:nth-child(5n+2) { --team-accent: #9de3d7; }
@@ -137,16 +132,16 @@
   place-items: center;
   width: clamp(48px, 8vw, 82px);
   aspect-ratio: 1;
-  background: linear-gradient(138deg, var(--team-accent) 50%, var(--court-deep) 50.5%);
-  color: #fff;
-  -webkit-text-stroke: 1px var(--court-night);
+  background: linear-gradient(138deg, var(--team-accent) 50%, var(--navy) 50.5%);
+  color: var(--white);
+  -webkit-text-stroke: 1px var(--ink);
   font: 900 clamp(1.35rem, 3.6vw, 2.3rem)/1 Impact, 'Arial Narrow', Arial, sans-serif;
 }
 .roster-card h3 { margin: 0 0 7px; font-size: clamp(1.25rem, 2.8vw, 2.1rem); line-height: 1.05; overflow-wrap: anywhere; text-transform: none; }
-.roster-pair { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; color: #365160; overflow-wrap: anywhere; }
+.roster-pair { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; color: var(--blue); overflow-wrap: anywhere; }
 
 @media (hover: hover) {
-  .roster-card:hover { border-color: #8caaa5; border-left-color: var(--team-accent); box-shadow: 0 10px 22px #1233311a; transform: translateY(-3px); }
+  .roster-card:hover { border-color: var(--steel); border-left-color: var(--blue); box-shadow: 0 10px 22px #0002; transform: translateY(-3px); }
 }
 @supports (animation-timeline: view()) {
   .roster-card { animation: roster-arrive linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
